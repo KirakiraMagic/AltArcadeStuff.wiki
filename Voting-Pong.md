@@ -9,6 +9,10 @@ Before game:
 * Any subsequent devices that join become voting controllers.
 * Game starts when all connected voting controllers indicate being ready.
 
+<img width="202" alt="image" src="https://github.com/user-attachments/assets/6c27a433-89b1-4321-9526-3b488ec29f39">
+<img width="443" alt="image" src="https://github.com/user-attachments/assets/63d82848-5df3-4531-9f75-dffcbaac11c8">
+
+
 During the game:
 
 On game start, the paddle width is determined by the field width divided by the number of players. The max width is 1/2 the screen width and the minimum width is about 7x the field width.
