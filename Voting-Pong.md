@@ -27,4 +27,5 @@ To win, one side must have over 11 points and have a lead of at least 2 points o
 Web Socket:
 
 [Server Code](https://github.com/KirakiraMagic/AltArcadeStuff/blob/main/pongaltarcade/ws.py)
+
 [Godot Code to Interface with Websocket](https://github.com/KirakiraMagic/AltArcadeStuff/blob/main/pongaltarcade/global.gd)
