@@ -1,3 +1,5 @@
+[Play Here](https://kirakiramagic.me/alt_pong/voting_pong.html)
+
 Features:
 * Paddle That Resizes based on number of players
 * Players Vote to move a paddle left or right
