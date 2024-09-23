@@ -4,9 +4,21 @@ Features:
 * Websocket Server that sends and receives voting data from multiple devices
 * Enemy CPU Paddle
 
-
 Before game:
-First device to join becomes the playfield that has the game on it.
-Any subsequent devices that joins become voting controllers.
-Game starts when all voting controllers indicate being ready.
+* First device to join becomes the playfield that has the game on it.
+* Any subsequent devices that join become voting controllers.
+* Game starts when all connected voting controllers indicate being ready.
 
+During the game:
+
+On game start, the paddle width is determined by the field width divided by the number of players. The max width is 1/2 the screen width and the minimum width is about 7x the field width.
+
+If it is the first point of the game, the ball is served towards the enemy. The ball will bounce off paddles and the wall until a point is scored. Whenever the ball bounces off a wall or paddle and plays a sound.
+
+If the ball passes behind a paddle into the goal zone, a point is awarded to the side that scored (the side opposing the side where the goal was). After this the ball will respawn and a new point will start. At the beginning of a point, the ball will be served to the player who lost the point before. 
+
+Voting:
+Each player is presented with a screen on their device that gives them the options left and right. They can vote to move the paddle left or right by a distance equal to the width of the paddle. After voting they will be unable to vote again until voting reopens. Voting reopens whenever the ball bounces off of the player team's paddle or at the start of a point (after the ball respawns).
+
+Winning:
+To win, one side must have over 11 points and have a lead of at least 2 points over the other side. If this condition is reached the game ends.
