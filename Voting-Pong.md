@@ -17,6 +17,8 @@ Before game:
 
 During the game:
 
+<img width="455" alt="image" src="https://github.com/user-attachments/assets/7c6532a0-bbfa-42b4-8eae-5783e1015d96">
+
 On game start, the paddle width is determined by the field width divided by the number of players. The max width is 1/2 the screen width and the minimum width is about 7x the field width.
 
 If it is the first point of the game, the ball is served towards the enemy. The ball will bounce off paddles and the wall until a point is scored. Whenever the ball bounces off a wall or paddle and plays a sound.
