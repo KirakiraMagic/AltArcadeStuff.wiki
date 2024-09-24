@@ -17,6 +17,8 @@
 
 ## During the game:
 
+[Video](https://photos.app.goo.gl/NFgRJK2WdAVzn3WM7)(sorry it's upside down I'm trying to fix it)
+
 <img width="455" alt="image" src="https://github.com/user-attachments/assets/7c6532a0-bbfa-42b4-8eae-5783e1015d96">
 
 On game start, the paddle width is determined by the field width divided by the number of players. The max width is 1/2 the screen width and the minimum width is about 7x the field width.
