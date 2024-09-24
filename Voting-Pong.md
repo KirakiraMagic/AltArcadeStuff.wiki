@@ -27,6 +27,7 @@ If the ball passes behind a paddle into the goal zone, a point is awarded to the
 
 ## Voting:
 <img width="200" alt="image" src="https://github.com/user-attachments/assets/e41342e3-8f5a-423a-bdac-0d34ec76ae8c">
+
 Each player is presented with a screen on their device that gives them the options left and right. They can vote to move the paddle left or right by a distance equal to the width of the paddle. After voting they will be unable to vote again until voting reopens. Voting reopens whenever the ball bounces off of the player team's paddle or at the start of a point (after the ball respawns).
 
 $$ Winning:
