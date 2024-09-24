@@ -37,3 +37,5 @@ Web Socket:
 [Server Code](https://github.com/KirakiraMagic/AltArcadeStuff/blob/main/pongaltarcade/ws.py)
 
 [Godot Code to Interface with Websocket](https://github.com/KirakiraMagic/AltArcadeStuff/blob/main/pongaltarcade/global.gd)
+
+To get a security token for the server (which is required as godot projects exported to html5 require secure connections) I used letencrypt.org.
