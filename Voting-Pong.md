@@ -40,4 +40,4 @@ To win, one side must have over 11 points and have a lead of at least 2 points o
 
 [Godot Code to Interface with Websocket](https://github.com/KirakiraMagic/AltArcadeStuff/blob/main/pongaltarcade/global.gd)
 
-To get a security token for the server (which is required as godot projects exported to html5 require secure connections) I used letencrypt.org.
+To get a security token for the server (which is required as Godot projects exported to html5 require secure connections) I used letencrypt.org and Certify Certificate Manager.
